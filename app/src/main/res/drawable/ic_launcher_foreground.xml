@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original 3D printer extruder nozzle & wireframe isometric cube -->
+    <!-- Extruder carriage / heatsink block -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M43,26 L65,26 L65,34 L43,34 Z" />
+    <!-- Heater block fins detail -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M45,28.5 L63,28.5 L63,30 L45,30 Z" />
+    <!-- Tapered brass nozzle tip -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M47,34 L61,34 L56.5,42.5 L51.5,42.5 Z" />
+    <!-- Extruded filament line connecting nozzle to top vertex -->
+    <path
+        android:strokeColor="#00C2A8"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M54,42.5 L54,47" />
+    <!-- Subtle translucent fills for isometric cube faces -->
+    <path
+        android:fillColor="#2600C2A8"
+        android:pathData="M54,47 L72,56 L54,65 L36,56 Z" />
+    <path
+        android:fillColor="#1A38BDF8"
+        android:pathData="M36,56 L54,65 L54,82 L36,73 Z" />
+    <path
+        android:fillColor="#3300C2A8"
+        android:pathData="M72,56 L54,65 L54,82 L72,73 Z" />
+    <!-- Wireframe cube outer & inner edges -->
+    <path
+        android:strokeColor="#00C2A8"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M54,47 L72,56 L72,73 L54,82 L36,73 L36,56 Z" />
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M36,56 L54,65 L72,56 M54,65 L54,82" />
+    <!-- Horizontal 3D-print layer lines on front-left face -->
+    <path
+        android:strokeColor="#9938BDF8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M40,63.5 L50,68.5 M40,68.5 L50,73.5" />
+</vector>

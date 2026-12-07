@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Cockpit Palette (Default) -->
+    <color name="astro_dark_bar">#0B0E14</color>
+    <color name="astro_surface">#141923</color>
+    <color name="astro_accent">#00C2A8</color>
+    <color name="astro_text_primary">#F1F5F9</color>
+    <color name="astro_text_secondary">#94A3B8</color>
+
+    <color name="cockpit_bg">#0B0E14</color>
+    <color name="cockpit_surface_1">#141923</color>
+    <color name="cockpit_surface_2">#1C2331</color>
+    <color name="cockpit_surface_3">#252E40</color>
+    <color name="cockpit_divider">#1F2937</color>
+    <color name="cockpit_accent">#00C2A8</color>
+    <color name="cockpit_accent_container">#133835</color>
+    <color name="cockpit_sky">#38BDF8</color>
+    <color name="cockpit_rose">#F43F5E</color>
+    <color name="cockpit_text_primary">#F1F5F9</color>
+    <color name="cockpit_text_secondary">#94A3B8</color>
+    <color name="cockpit_text_muted">#64748B</color>
+
+    <!-- Light Workshop Palette (Optional Toggle) -->
+    <color name="light_bg">#F4F6F9</color>
+    <color name="light_surface_1">#FFFFFF</color>
+    <color name="light_surface_2">#EDF1F7</color>
+    <color name="light_divider">#E2E8F0</color>
+    <color name="light_accent">#009688</color>
+    <color name="light_accent_container">#D9F3EE</color>
+    <color name="light_rose">#E11D48</color>
+    <color name="light_text_primary">#0F172A</color>
+    <color name="light_text_secondary">#475569</color>
+    <color name="light_text_muted">#64748B</color>
+    <color name="light_nav_scrim">#80000000</color>
+</resources>

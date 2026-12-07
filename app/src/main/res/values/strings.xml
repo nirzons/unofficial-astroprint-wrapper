@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unofficial Web Wrapper for AstroPrint</string>
+
+    <!-- First-Launch Unofficial Client Disclaimer -->
+    <string name="disclaimer_title">Unofficial Client</string>
+    <string name="disclaimer_message">Unofficial Client: This is an independent, open-source WebView wrapper and is not affiliated with, endorsed by, or connected to AstroPrint or PRINT&amp;GO.</string>
+    <string name="disclaimer_accept">I Understand</string>
+
+    <!-- Bottom Navigation & Screen Titles -->
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_history">History</string>
+    <string name="nav_more">More</string>
+    <string name="title_library">Design Library</string>
+    <string name="sheet_printer_profiles">Printer Profiles</string>
+
+    <!-- Top Bar & FAB -->
+    <string name="action_keep_awake_on">Keep screen on while monitoring (enabled)</string>
+    <string name="action_keep_awake_off">Keep screen on while monitoring (disabled)</string>
+    <string name="keep_awake_enabled_toast">Screen will stay awake on Monitor</string>
+    <string name="keep_awake_disabled_toast">Screen sleep restored</string>
+    <string name="action_upload_design">Upload 3D model or G-code</string>
+    <string name="upload_trigger_unavailable">Use the page upload button to add a file.</string>
+
+    <!-- More Bottom Sheet -->
+    <string name="sheet_storage_label">Cloud Storage</string>
+    <string name="sheet_section_workspace">Workspace</string>
+    <string name="sheet_section_preferences">Preferences</string>
+    <string name="sheet_section_account">Account</string>
+    <string name="sheet_section_about">About</string>
+    <string name="sheet_version_format">Version %1$s</string>
+    <string name="sheet_license_summary">MIT License · Unofficial open-source wrapper</string>
+    <string name="about_dialog_title">About &amp; License</string>
+    <string name="about_dialog_message">%1$s\nVersion %2$s (%3$d)\n\nUnofficial Client: This is an independent, open-source WebView wrapper and is not affiliated with, endorsed by, or connected to AstroPrint or PRINT&amp;GO.\n\nLicensed under the MIT License.\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, provided that the copyright notice and permission notice are included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND.</string>
+    <string name="sheet_build_plate">Build Plate</string>
+    <string name="sheet_print_captures">Print Captures</string>
+    <string name="sheet_settings">Printers &amp; Settings</string>
+    <string name="sheet_astrocenter">AstroCenter Home</string>
+    <string name="sheet_dark_theme">Dark Cockpit Theme</string>
+    <string name="sheet_keep_screen_on">Keep Screen On (Monitor)</string>
+    <string name="sheet_account">Account &amp; Plan</string>
+    <string name="sheet_reload">Reload Page</string>
+    <string name="sheet_sign_out">Sign Out</string>
+
+    <!-- Errors, Popups & File Actions -->
+    <string name="error_title">Unable to reach AstroPrint</string>
+    <string name="error_subtitle">Check your internet connection and try again.</string>
+    <string name="error_host_lookup">Could not find AstroPrint. Check your internet connection and try again.</string>
+    <string name="error_connect">Could not connect to AstroPrint. Check your network and try again.</string>
+    <string name="error_timeout">The connection to AstroPrint timed out. Please try again.</string>
+    <string name="error_ssl">Could not establish a secure connection to AstroPrint.</string>
+    <string name="error_http_server">AstroPrint server returned an error (HTTP %1$d). Please try again.</string>
+    <string name="error_renderer_crashed">The page encountered an unexpected issue. Tap Retry to reload.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="popup_sign_in_title">Sign in</string>
+    <string name="popup_load_error">Could not load sign-in page. Check your connection and try again.</string>
+    <string name="file_chooser_title">Select 3D Model or G-Code File</string>
+    <string name="file_chooser_unavailable">No file picker app found on this device.</string>
+    <string name="download_started">Downloading %1$s…</string>
+    <string name="download_completed">Saved %1$s to Downloads</string>
+    <string name="download_completed_app_storage">Saved %1$s to app Downloads</string>
+    <string name="download_failed">Unable to complete download.</string>
+    <string name="download_insecure">Blocked insecure HTTP download.</string>
+    <string name="download_unsupported">This file download type is not supported directly.</string>
+</resources>

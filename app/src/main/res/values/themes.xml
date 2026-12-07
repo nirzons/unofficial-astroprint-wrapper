@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AstroPrintMobile" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/cockpit_accent</item>
+        <item name="colorOnPrimary">@color/cockpit_bg</item>
+        <item name="colorSecondaryContainer">@color/cockpit_accent_container</item>
+        <item name="colorOnSecondaryContainer">@color/cockpit_accent</item>
+        <item name="android:windowBackground">@color/cockpit_bg</item>
+        <item name="android:statusBarColor">@color/cockpit_bg</item>
+        <item name="android:navigationBarColor">@color/cockpit_surface_1</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.AstroPrintMobile" parent="Base.Theme.AstroPrintMobile" />
+
+    <style name="Theme.AstroPrintMobile.Dialog" parent="Theme.AstroPrintMobile">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/cockpit_bg</item>
+    </style>
+
+    <style name="Theme.AstroPrintMobile.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cockpit_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.AstroPrintMobile</item>
+    </style>
+
+    <style name="Widget.AstroPrint.BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/cockpit_accent_container</item>
+    </style>
+</resources>

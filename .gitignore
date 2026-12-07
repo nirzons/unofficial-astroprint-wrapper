@@ -1,0 +1,34 @@
+# Signing keys, keystores & local secrets
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+keystore.properties
+
+# Local environment configuration
+local.properties
+
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+app/release/
+
+# Compiled Android binaries & artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Android Studio / NDK scratch directories
+captures/
+.externalNativeBuild/
+.cxx/
